@@ -1,1 +1,1 @@
-Welcome to the group assistant wiki!
+Это документация пользователя приложения Group Assistant.
