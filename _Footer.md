@@ -1,1 +1,0 @@
-[🤡](https://vk.com/id194144317) **Group Assistant 2023**
